@@ -34,7 +34,7 @@ If you wish to create an empty project instead, fill in at least the project Nam
 
 > To create a new diagram in an empty project, click on the diagram pane. The tabs for classes, properties and individuals shall be to the right. Double-click an item in a list to seed a query from it.
 
-## 3. Select a diagram to work with
+## 3. Select a diagram
 
 Click on the newly created Project and you will see the **Diagrams view**. Choose a diagram to work with.
 
