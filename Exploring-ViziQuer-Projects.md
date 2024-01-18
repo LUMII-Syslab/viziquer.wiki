@@ -55,7 +55,7 @@ Another option is exploring the queries predefined in the sample project. The Eu
 
 Let's select the diagram **"Initial_Example_Analyzed"**.
 
-## 4. Explore the Visual Queries
+## 4. Explore the visual queries
 
 A diagram may contain multiple queries (connected graphs that start with orange rectangles – query "seed" nodes). 
 
@@ -67,7 +67,7 @@ Right-click on the query (orange rectangle) you are interested in and choose:
 
 The result will be shown at the bottom of the screen.
 
-## 5. View the Result
+## 5. View the result
 
 The result – a SPARQL query (if you chose "Generate query SPARQL") or a result of its execution (if you chose "Execute query") – will appear at the bottom of the screen.
 
