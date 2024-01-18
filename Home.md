@@ -6,7 +6,7 @@ It allows users to visually construct and execute rich SPARQL queries.
 - ViziQuer website: https://viziquer.lumii.lv/
 - ViziQuer application: https://viziquer.app/
 
-## HowTo: Using ViziQuer
+## Using ViziQuer
 
 - [[Exploring ViziQuer Projects]]
 
