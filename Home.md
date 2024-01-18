@@ -1,0 +1,15 @@
+# Welcome to the ViziQuer wiki!
+
+ViziQuer is a tool for visual exploration and queries over large RDF datasets.
+It allows users to visually construct and execute rich SPARQL queries.
+
+- ViziQuer website: https://viziquer.lumii.lv/
+- ViziQuer application: https://viziquer.app/
+
+## HowTo: Using ViziQuer
+
+- [[Exploring ViziQuer Projects]]
+
+## Feedback
+
+If you have suggestions or questions related to ViziQuer documentation please create a Github issue or contact us at `viziquer@lumii.lv`.
