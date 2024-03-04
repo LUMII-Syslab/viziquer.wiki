@@ -13,4 +13,4 @@ It allows users to visually construct and execute rich SPARQL queries.
 
 ## Feedback
 
-If you have suggestions or questions related to ViziQuer documentation please create a Github issue or contact us at `viziquer@lumii.lv`.
+If you have suggestions or questions related to ViziQuer or its documentation please create a Github issue or contact us at `viziquer@lumii.lv`.
