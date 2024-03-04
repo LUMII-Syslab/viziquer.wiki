@@ -11,6 +11,10 @@ It allows users to visually construct and execute rich SPARQL queries.
 - [[Getting Started]]
 - [[Exploring ViziQuer Projects]]
 
+## Advanced Topics
+
+- [[Local Installation]] of ViziQuer
+
 ## Feedback
 
 If you have suggestions or questions related to ViziQuer or its documentation please create a Github issue or contact us at `viziquer@lumii.lv`.
