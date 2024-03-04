@@ -11,13 +11,11 @@ You may also install ViziQuer locally.
 
 ---
 
-In order to help users construct visual queries ViziQuer needs to know the schema (classes, properties, ...) of the SPARQL endpoint. Schemas of some popular knowledge graphs have been preloaded to [viziquer.app](https://viziquer.app/) and are ready for use.
+To facilitate the construction of visual queries, ViziQuer requires knowledge of the schema (including classes, properties, etc.) of the SPARQL endpoint. Several schemas from popular knowledge graphs are already preloaded on [viziquer.app](https://viziquer.app/) and are immediately available for use.
 
+If you need to query a SPARQL endpoint whose schema is not preloaded, you may:
 
-
-In case if you want to query a SPARQL endpoint which is not on the list of preloaded endpoint schemas you may:
-
-* ask us to add the schema of a particular SPARQL endpoint to the list by contacting us (by writing a Github ticket or e-mailing us at `viziquer@lumii.lv`);
+* ask us to add the schema of a SPARQL endpoint to the list by contacting us (by writing a Github ticket or e-mailing us at `viziquer@lumii.lv`);
 * create a local ViziQuer installation.
 
-In a local ViziQuer installation you can collect schemas of any knowledge graphs you are interested in.
+Installing ViziQuer locally enables you to query (and collect schemas from) any knowledge graphs of interest, offering greater flexibility and customization for your projects.
