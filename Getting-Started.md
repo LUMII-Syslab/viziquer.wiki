@@ -9,7 +9,7 @@ Construct visual SPARQL queries by using the [ViziQuer visual notation](https://
 
 You may also install ViziQuer locally.
 
----
+## Knowledge Graph Schemas
 
 To facilitate the construction of visual queries, ViziQuer requires knowledge of the schema (including classes, properties, etc.) of the SPARQL endpoint. Several schemas from popular knowledge graphs are already preloaded on [viziquer.app](https://viziquer.app/) and are immediately available for use.
 
