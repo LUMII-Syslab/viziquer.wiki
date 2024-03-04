@@ -16,6 +16,6 @@ To facilitate the construction of visual queries, ViziQuer requires knowledge of
 If you need to query a SPARQL endpoint whose schema is not preloaded, you may:
 
 * ask us to add the schema of a SPARQL endpoint to the list by contacting us (by writing a Github ticket or e-mailing us at `viziquer@lumii.lv`);
-* create a local ViziQuer installation.
+* create a [[Local Installation]] of ViziQuer.
 
 Installing ViziQuer locally enables you to query (and collect schemas from) any knowledge graphs of interest, offering greater flexibility and customization for your projects.
