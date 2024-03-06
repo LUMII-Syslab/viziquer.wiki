@@ -15,6 +15,14 @@ It allows users to visually construct and execute rich SPARQL queries.
 
 - [[Local Installation]] of ViziQuer
 
+## References
+
+If you want to refer to ViziQuer please cite the following publication:
+
+K. Cerans, A. Sostaks, U. Bojars, J. Ovcinnikova, L. Lace, M. Grasmanis, A. Romane, A. Sprogis and J. Barzdins. *ViziQuer: a Web-based Tool for Visual Diagrammatic Queries over RDF Data*. In The Semantic Web: ESWC 2018 Satellite Events, Springer Verlag Lecture Notes in Computer Science, Vol.11155, pp.158-163 ([PDF](https://viziquer.lumii.lv/papers/2018_ESWC_ViziQuer_Demo.pdf)).
+
+A detailed list of ViziQuer publications can be found on the [ViziQuer project page](https://viziquer.lumii.lv/).
+
 ## Feedback
 
 If you have suggestions or questions related to ViziQuer or its documentation please create a Github issue or contact us at `viziquer@lumii.lv`.
