@@ -85,11 +85,7 @@ Query results:
 
 ## Additional Information
 
-- [Main ViziQuer page](https://viziquer.lumii.lv/)
-
-
-
-
+- [ViziQuer project page](https://viziquer.lumii.lv/)
 
 
 
