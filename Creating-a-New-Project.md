@@ -2,17 +2,9 @@
 
 This guide explains users how to start using ViziQuer by creating a new project.
 
-## 1. Log in to ViziQuer
-
 To start using ViziQuer log in to https://viziquer.app/
 
-Sign up if you do not have an account yet.
-
-For signing up any e-mail-like string will work as an account name, e-mail verification is not performed.
-
-Next, you will see the "Projects" screen (this screen can also be accessed by choosing "Projects" in the left sidebar).
-
-## 2. Create a new project
+## 1. Create a new project
 
 On the "Projects" screen, click the "New project" button and the "Create project" form will appear. 
 
@@ -22,7 +14,7 @@ In the "Create project" form choose to start an empty project:
 
 Fill in at least the project Name field and click "OK".
 
-## 3. Configure the project
+## 2. Configure the project
 
 Click on the newly created Project and you will see the **Diagrams view**. On this view, you can configure Project settings and work with Diagrams.
 
@@ -38,7 +30,7 @@ Choose at least the DSS Schema setting from the drop-down list. Other settings w
 
 > If you need to work with a custom SPARQL endpoint please refer to the ["Knowledge Graph Schemas" section](https://github.com/LUMII-Syslab/viziquer/wiki/Getting-Started#knowledge-graph-schemas) of the "Getting Started" page.
 
-## 4. Create a new diagram
+## 3. Create a new diagram
 
 Click on the "New diagram" button and enter the name of the new diagram.
 
@@ -62,7 +54,7 @@ For additional information on various visual queries you can create with ViziQue
 
 > Note: A diagram may contain multiple queries (connected graphs that start with orange rectangles – query "seed" nodes).
 
-## 5. Run the visual query
+## 4. Run the visual query
 
 Congratulations! – You have created your first ViziQuer query.
 
@@ -74,7 +66,7 @@ Right-click or Ctrl-click on the query (orange rectangle) and choose:
 
 The result will be shown in tabs at the bottom of the screen.
 
-## 6. View the result
+## 5. View the result
 
 The result – a SPARQL query (if you chose "Generate query SPARQL") or a result of its execution (if you chose "Execute query") – will appear at the bottom of the screen.
 
@@ -88,7 +80,7 @@ Query results:
 
 <img width="900" alt="image" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/1cab9044-f8f0-4333-a4cd-731e368cf13e">
 
-## 7. Continue exploring
+## 6. Continue exploring
 
 You can build more complex queries for searching for objects of multiple classes (nodes) connected by relationships, ...
 
