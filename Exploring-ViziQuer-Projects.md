@@ -4,17 +4,9 @@ This guide explains users how to start using ViziQuer and how to explore sample 
 
 For the rest of this guide we will use the **Europeana sample project**.
 
-## 1. Log in to ViziQuer
-
 To start using ViziQuer log in to https://viziquer.app/
 
-Sign up if you do not have an account yet.
-
-For signing up any e-mail-like string will work as an account name, e-mail verification is not performed.
-
-Next, you will see the "Projects" screen (this screen can also be accessed by choosing "Projects" in the left sidebar).
-
-## 2. Create a new project
+## 1. Create a new project
 
 On the "Projects" screen, click the "New project" button and the "Create project" form will appear. 
 
@@ -28,7 +20,7 @@ For the rest of this document we will use the **Europeana sample project**. Crea
 
 If you wish to create an empty project instead, fill in at least the project Name field and click "OK". See [[Creating a New Project]] for more information.
 
-## 3. Select a diagram
+## 2. Select a diagram
 
 Click on the newly created Project and you will see the **Diagrams view**. Choose a diagram to work with.
 
@@ -47,7 +39,7 @@ Another option is exploring the queries predefined in the sample project. The Eu
 
 Let's select the diagram **"Initial_Example_Analyzed"**.
 
-## 4. Explore the visual queries
+## 3. Explore the visual queries
 
 A diagram may contain multiple queries (connected graphs that start with orange rectangles – query "seed" nodes). 
 
@@ -59,7 +51,7 @@ Right-click on the query (orange rectangle) you are interested in and choose:
 
 The result will be shown at the bottom of the screen.
 
-## 5. View the result
+## 4. View the result
 
 The result – a SPARQL query (if you chose "Generate query SPARQL") or a result of its execution (if you chose "Execute query") – will appear at the bottom of the screen.
 
