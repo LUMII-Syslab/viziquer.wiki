@@ -42,7 +42,7 @@ Choose at least the DSS Schema setting from the drop-down list. Other settings w
 
 Click on the "New diagram" button and enter the name of the new diagram.
 
-The tabs for lists classes, properties and individuals (from the data schema) will appear in the right sidebar. Double-click an item in a list to seed a query from it. 
+The tabs for lists of classes, properties and individuals (from the data schema) will appear in the right sidebar. Double-click an item in a list to seed a query from it. 
 
 <img width="400" alt="image" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/712b6b04-1fcb-4706-b53a-98c70637e140">
 
@@ -58,7 +58,7 @@ Example of the context menu:
 
 <img width="400" alt="Context menu" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/04484e78-52ef-493d-8c62-a505566cb2a0">
 
-For additional information on various visual queries you can create with ViziQuer please see [ViziQuer User Manual](https://viziquer.lumii.lv/VQ_UserManual.pdf)
+For additional information on various visual queries you can create with ViziQuer please see [ViziQuer User Manual](https://viziquer.lumii.lv/VQ_UserManual.pdf).
 
 > Note: A diagram may contain multiple queries (connected graphs that start with orange rectangles – query "seed" nodes).
 
