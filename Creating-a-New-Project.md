@@ -18,17 +18,33 @@ On the "Projects" screen, click the "New project" button and the "Create project
 
 In the "Create project" form choose to start an empty project:
 
-<img alt="Screenshot: ViziQuer create project screen" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/832d4929-915d-4f93-b113-821c34550926" height=600>
+<img width="500" alt="Screenshot: ViziQuer create project screen" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/83b47830-b1c9-488a-a0db-715aaed8d3cf">
 
 Fill in at least the project Name field and click "OK".
 
-> When you create an empty project, its contents can be uploaded (using the 'Upload Project' button) later from a sample project file or URL.
+## 3. Configure the project
 
-> To create a new diagram in an empty project, click on the diagram pane. The tabs for classes, properties and individuals shall be to the right. Double-click an item in a list to seed a query from it.
+Click on the newly created Project and you will see the **Diagrams view**. On this view, you can configure Project settings and work with Diagrams.
+
+Next, configure Project settings by clicking the "gear" icon (Settings) at the top of the screen:
+
+<img width="450" alt="Settings icon" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/d4166d52-96d9-485a-982d-1881fee437b6">
+
+Choose at least the DSS Schema setting from the drop-down list. Other settings will get populated based on the chosen DSS Schema.
+
+<img width="500" alt="Screenshot: project settings" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/0c850347-6a02-4db3-b4dd-b1ab5eb3221d">
+
+> Note: You may also leave the DSS Schema setting blank and just configure the SPARQL Endpoint but in this case ViziQuer will lack schema information that is necessary for suggesting class and property names.
+
+> If you need to work with a custom SPARQL endpoint please refer to the ["Knowledge Graph Schemas" section](https://github.com/LUMII-Syslab/viziquer/wiki/Getting-Started#knowledge-graph-schemas) of the "Getting Started" page.
 
 ## 3. Select a diagram
 
 Click on the newly created Project and you will see the **Diagrams view**. Choose a diagram to work with.
+
+> To create a new diagram in an empty project, click on the diagram pane. The tabs for classes, properties and individuals shall be to the right. Double-click an item in a list to seed a query from it.
+
+
 
 Here you can: 
 - explore the example queries included in the sample project
