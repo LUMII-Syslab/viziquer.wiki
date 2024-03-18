@@ -26,13 +26,7 @@ In the "Create project" form you can choose:
 
 For the rest of this document we will use the **Europeana sample project**. Create a new project, choosing the "Initialise by Europeana sample project" option (radio button), and proceed to the next step.
 
-If you wish to create an empty project instead, fill in at least the project Name field and click "OK".
-
-> Starting a new ViziQuer project is described here (ToDo: create a document + add a link)
-
-> When you create an empty project, its contents can be uploaded (using the 'Upload Project' button) later from a sample project file or URL.
-
-> To create a new diagram in an empty project, click on the diagram pane. The tabs for classes, properties and individuals shall be to the right. Double-click an item in a list to seed a query from it.
+If you wish to create an empty project instead, fill in at least the project Name field and click "OK". See [[Creating a New Project]] for more information.
 
 ## 3. Select a diagram
 
@@ -47,9 +41,7 @@ Here you can:
 
 If you want to create new queries (to the Europeana SPARQL endpoint in this case) you can choose to work in a new diagram (choose the "New Working Area" diagram or click the "New diagram" button).
 
-> Working with creating new queries is described here (ToDo: add a link)
-
-> In essence: The tabs for classes, properties and individuals shall be to the right. Double-click an item in a list to seed a query from it.
+See ["Create a new diagram"](https://github.com/LUMII-Syslab/viziquer/wiki/Creating-a-New-Project#4-create-a-new-diagram) for more information about creating new queries.
 
 Another option is exploring the queries predefined in the sample project. The Europeana project offers two diagrams: "Example (Europeana PRO)" and "Initial_Example_Analyzed".
 
