@@ -1,4 +1,4 @@
-# Exploring ViziQuer Projects
+# Creating a New Project
 
 This guide explains users how to start using ViziQuer by creating a new project.
 
