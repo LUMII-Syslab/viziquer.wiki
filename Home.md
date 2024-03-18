@@ -9,6 +9,7 @@ It allows users to visually construct and execute rich SPARQL queries.
 ## Using ViziQuer
 
 - [[Getting Started]]
+- [[Creating a New Project]]
 - [[Exploring ViziQuer Projects]]
 
 ## Advanced Topics
