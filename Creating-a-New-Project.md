@@ -38,44 +38,43 @@ Choose at least the DSS Schema setting from the drop-down list. Other settings w
 
 > If you need to work with a custom SPARQL endpoint please refer to the ["Knowledge Graph Schemas" section](https://github.com/LUMII-Syslab/viziquer/wiki/Getting-Started#knowledge-graph-schemas) of the "Getting Started" page.
 
-## 3. Select a diagram
+## 4. Create a new diagram
 
-Click on the newly created Project and you will see the **Diagrams view**. Choose a diagram to work with.
+Click on the "New diagram" button and enter the name of the new diagram.
 
-> To create a new diagram in an empty project, click on the diagram pane. The tabs for classes, properties and individuals shall be to the right. Double-click an item in a list to seed a query from it.
+The tabs for lists classes, properties and individuals (from the data schema) will appear in the right sidebar. Double-click an item in a list to seed a query from it. 
 
+<img width="400" alt="image" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/712b6b04-1fcb-4706-b53a-98c70637e140">
 
+The new item will appear as an orange (query focus) node. Next, you can:
+- click the newly created node and, in the right sidebar, set query properties such as the attributes to return from the query
+- right-click or Ctrl-click on the node and choose an action from the context menu (e.g. to add a link to another node)
 
-Here you can: 
-- explore the example queries included in the sample project
-- create new queries
+When selecting information about the node attributes or relations between nodes, ViziQuer offers *term auto-completion* by clicking Ctrl+Space.
 
-<img width="800" alt="ViziQuer diagrams view" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/9a5e2c44-0e64-4e77-b3aa-6ebac112f76e">
+<img width="500" alt="Right sidebar" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/8a93e855-cd54-4b17-9565-920a71370749">
 
+Example of the context menu:
 
-If you want to create new queries (to the Europeana SPARQL endpoint in this case) you can choose to work in a new diagram (choose the "New Working Area" diagram or click the "New diagram" button).
+<img width="400" alt="Context menu" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/04484e78-52ef-493d-8c62-a505566cb2a0">
 
-> Working with creating new queries is described here (ToDo: add a link)
+For additional information on various visual queries you can create with ViziQuer please see [ViziQuer User Manual](https://viziquer.lumii.lv/VQ_UserManual.pdf)
 
-> In essence: The tabs for classes, properties and individuals shall be to the right. Double-click an item in a list to seed a query from it.
+> Note: A diagram may contain multiple queries (connected graphs that start with orange rectangles – query "seed" nodes).
 
-Another option is exploring the queries predefined in the sample project. The Europeana project offers two diagrams: "Example (Europeana PRO)" and "Initial_Example_Analyzed".
+## 5. Run the visual query
 
-Let's select the diagram **"Initial_Example_Analyzed"**.
+Congratulations! – You have created your first ViziQuer query.
 
-## 4. Explore the visual queries
+<img width="200" alt="Example ViziQuer visual query" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/af4b637a-ac3a-46a3-9a25-d942e1bfba0f">
 
-A diagram may contain multiple queries (connected graphs that start with orange rectangles – query "seed" nodes). 
-
-Right-click on the query (orange rectangle) you are interested in and choose:
+Right-click or Ctrl-click on the query (orange rectangle) and choose:
 - **Generate query SPARQL** – to generate a SPARQL query
 - **Execute query** – to generate and execute the SPARQL query
 
-<img width="480" alt="ViziQuer visual query example" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/c92f26d9-6e20-4ec8-add8-cfd0871f6a5d">
+The result will be shown in tabs at the bottom of the screen.
 
-The result will be shown at the bottom of the screen.
-
-## 5. View the result
+## 6. View the result
 
 The result – a SPARQL query (if you chose "Generate query SPARQL") or a result of its execution (if you chose "Execute query") – will appear at the bottom of the screen.
 
@@ -83,17 +82,24 @@ Here you can fine-tune the generated query if necessary.
 
 Generated query:
 
-<img width="449" alt="Generated SPARQL query" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/00bb13ba-69c5-406b-8f03-a0652b08668b">
+<img width="484" alt="Generated SPARQL query" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/5a811084-ce2a-4da8-8a92-fd3c1842c8cc">
 
 Query results:
 
-<img width="986" alt="SPARQL query results" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/42eb4e55-deeb-40e2-916a-bb26d663530b">
+<img width="900" alt="image" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/1cab9044-f8f0-4333-a4cd-731e368cf13e">
+
+## 7. Continue exploring
+
+You can build more complex queries for searching for objects of multiple classes (nodes) connected by relationships, ...
+
+<img width="200" alt="image" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/81edc42d-6dce-46ad-bb2a-c578c6323ace">
 
 ---
 
 ## Additional Information
 
-- [ViziQuer project page](https://viziquer.lumii.lv/)
+- [ViziQuer User Manual](https://viziquer.lumii.lv/VQ_UserManual.pdf)
+- [ViziQuer Visual Notation Examples](https://viziquer.lumii.lv/DBPedia_ShortIntro.pdf)
 
 
 
