@@ -8,17 +8,20 @@ To start using ViziQuer log in to https://viziquer.app/
 
 On the "Projects" screen, click the "New project" button and the "Create project" form will appear. 
 
-In the "Create project" form choose to start an empty project:
+In the "Create project" form follow one of the three options:
+### A. Choose a data schema (DSS Schema) from the offered schema options
+### B. Select a pre-defined example project (if available), or
+### C. Choose to start an empty project and enter the project name (leave the project configuration for later):
 
 <img width="500" alt="Screenshot: ViziQuer create project screen" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/83b47830-b1c9-488a-a0db-715aaed8d3cf">
 
-Fill in at least the project Name field and click "OK".
+Click "OK".
 
-## 2. Configure the project
+Click on the newly created Project and you will see the **Diagrams view**. On this view, you can work with diagrams and fine-tune the Project configuration settings, if necessary.
 
-Click on the newly created Project and you will see the **Diagrams view**. On this view, you can configure Project settings and work with Diagrams.
+## 2. Configure the project (optional)
 
-Next, configure Project settings by clicking the "gear" icon (Settings) at the top of the screen:
+To configure (fine-tune) the Project settings, click the "gear" icon (Settings) at the top of the screen:
 
 <img width="450" alt="Settings icon" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/d4166d52-96d9-485a-982d-1881fee437b6">
 
