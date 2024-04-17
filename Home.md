@@ -22,6 +22,18 @@ If you want to refer to ViziQuer please cite the following publication:
 
 K. Cerans, A. Sostaks, U. Bojars, J. Ovcinnikova, L. Lace, M. Grasmanis, A. Romane, A. Sprogis and J. Barzdins. *ViziQuer: a Web-based Tool for Visual Diagrammatic Queries over RDF Data*. In The Semantic Web: ESWC 2018 Satellite Events, Springer Verlag Lecture Notes in Computer Science, Vol.11155, pp.158-163 ([PDF](https://viziquer.lumii.lv/papers/2018_ESWC_ViziQuer_Demo.pdf)).
 
+```
+@article{Cerans2018,
+	author = {Čerāns, Kārlis and Šostaks, Agris and Bojārs, Uldis and Ovčiņņikova, Jūlija and Lāce, Lelde and Grasmanis, Mikus and Romāne, Aiga and Sproģis, Artūrs and Bārzdiņš, Juris},
+	title = {ViziQuer: A web-based tool for visual diagrammatic queries over RDF data},
+	year = {2018},
+	journal = {Lecture Notes in Computer Science},
+	volume = {11155 LNCS},
+	pages = {158 – 163},
+	doi = {10.1007/978-3-319-98192-5_30}
+}
+```
+
 A detailed list of ViziQuer publications can be found on the [ViziQuer project page](https://viziquer.lumii.lv/).
 
 ## Feedback
