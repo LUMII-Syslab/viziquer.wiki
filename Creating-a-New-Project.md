@@ -9,9 +9,9 @@ To start using ViziQuer log in to https://viziquer.app/
 On the "Projects" screen, click the "New project" button and the "Create project" form will appear. 
 
 In the "Create project" form follow one of the three options:
-### A. Choose a data schema (DSS Schema) from the offered schema options
-### B. Select a pre-defined example project (if available), or
-### C. Choose to start an empty project and enter the project name (leave the project configuration for later):
+- A. Choose a data schema (DSS Schema) from the offered schema options
+- B. Select a pre-defined example project (if available), or
+- C. Choose to start an empty project and enter the project name (leave the project configuration for later):
 
 <img width="500" alt="Screenshot: ViziQuer create project screen" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/83b47830-b1c9-488a-a0db-715aaed8d3cf">
 
