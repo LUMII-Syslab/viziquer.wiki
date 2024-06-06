@@ -11,6 +11,7 @@ It allows users to visually construct and execute rich SPARQL queries.
 - [[Getting Started]]
 - [[Creating a New Project]]
 - [[Exploring ViziQuer Projects]]
+- [[Visualizing SPARQL Queries]]
 
 ## Advanced Topics
 
