@@ -1,8 +1,8 @@
-# Creating a New Project
-
-This guide explains users how to start using ViziQuer by creating a new project.
+This guide explains users how to start using ViziQuer by creating a new project and filling it with diagram and query information.
 
 To start using ViziQuer log in to https://viziquer.app/
+
+# Create a New Project
 
 ## 1. Create a new project
 
@@ -37,7 +37,9 @@ Choose at least the DSS Schema setting from the drop-down list. Other settings w
 
 Click on the "New diagram" button and enter the name of the new diagram.
 
-The tabs for lists of classes, properties and individuals (from the data schema) will appear in the right sidebar. Double-click an item in a list to seed a query from it. 
+# Create Visual Queries
+
+In a query diagram the tabs for lists of classes, properties and individuals (from the data schema) will appear in the right sidebar. Double-click an item in a list to seed a query from it. 
 
 <img width="400" alt="image" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/712b6b04-1fcb-4706-b53a-98c70637e140">
 
