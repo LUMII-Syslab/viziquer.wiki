@@ -1,3 +1,5 @@
+To start visual query creation, create a new query diagram first. For that, in the project diagrams view, click on the "New diagram" button, choose 'Query' as the diagram type and enter the name of the new diagram.
+
 # Create Visual Queries
 
 In a query diagram the tabs for lists of classes, properties and individuals (from the data schema) will appear in the right sidebar. Double-click an item in a list to seed a query from it. 
