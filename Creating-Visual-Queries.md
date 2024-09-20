@@ -53,3 +53,7 @@ You can build more complex queries for searching for objects of multiple classes
 <img width="200" alt="image" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/81edc42d-6dce-46ad-bb2a-c578c6323ace">
 
 ---
+## Additional Information
+
+- [ViziQuer User Manual](https://viziquer.lumii.lv/VQ_UserManual.pdf)
+- [ViziQuer Visual Notation Examples](https://viziquer.lumii.lv/DBPedia_ShortIntro.pdf)
