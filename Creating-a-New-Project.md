@@ -35,7 +35,7 @@ Choose at least the DSS Schema setting from the drop-down list. Other settings w
 
 > If you need to work with a custom SPARQL endpoint please refer to the ["Knowledge Graph Schemas" section](https://github.com/LUMII-Syslab/viziquer/wiki/Getting-Started#knowledge-graph-schemas) of the "Getting Started" page.
 
-Once a project has been created, there are options of [[Creating Visual Queries]] and [[Exploring Visual Schema Diagrams]]
+Once a project has been created, there are options of [[Creating Visual Queries]] and Exploring [[Visual Schema Diagrams]].
 
 ## 3. Modifying the project's Data Schema
 
