@@ -2,7 +2,7 @@
 
 You can start using ViziQuer on [ViziQuer Playground](https://viziquer.app/) by:
 
-* [[Creating a New Project]], or:
+* [[Creating a New Project]], or
 * following the [[Exploring ViziQuer Projects]] guide.
 
 Construct visual SPARQL queries by using the [ViziQuer visual notation](https://viziquer.lumii.lv/DBPedia_ShortIntro.pdf). You may find additional information about it in the [ViziQuer User Guide](https://viziquer.lumii.lv/VQ_UserManual.pdf).
