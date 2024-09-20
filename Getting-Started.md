@@ -11,7 +11,7 @@ You may also install ViziQuer locally.
 
 ## Logging in to ViziQuer
 
-To start using ViziQuer log in to https://viziquer.app/
+To start using ViziQuer log in to [ViziQuer Playground](https://viziquer.app/).
 
 Sign up if you do not have an account yet (any e-mail-like string will work as an account name, e-mail verification is not performed).
 
