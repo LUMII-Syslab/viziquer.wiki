@@ -12,7 +12,7 @@ The ViziQuer tool suite consists of:
 * ViziQuer visual query tool itself
 * [Data Shape Server (DSS)](https://github.com/LUMII-Syslab/data-shape-server) for serving the data schemata to ViziQuer
   * DSS stores its data in a PostgreSQL database which also needs to be present
-* The [utility for data schema extraction](https://github.com/LUMII-Syslab/OBIS-SchemaExtractor) from a SPARQL endpoint (OBIS Schema extractor) and the utility for storing the data in the DSS schema database (provided within the DSS repository)
+* The [utility for data schema extraction](https://github.com/LUMII-Syslab/OBIS-SchemaExtractor) from a SPARQL endpoint (OBIS Schema extractor) and the utility for storing the data in the DSS schema database (provided within the DSS repository), see [[Schema Extraction]] for details.
 
 ## Data Shape Server (DSS)
 
