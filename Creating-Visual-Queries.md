@@ -59,3 +59,4 @@ You can build more complex queries for searching for objects of multiple classes
 
 - [ViziQuer User Manual](https://viziquer.lumii.lv/VQ_UserManual.pdf)
 - [ViziQuer Visual Notation Examples](https://viziquer.lumii.lv/DBPedia_ShortIntro.pdf)
+- [Visual Diagrammatic Queries in ViziQuer: Overview and Implementation](https://www.bjmc.lu.lv/fileadmin/user_upload/lu_portal/projekti/bjmc/Contents/11_2_07_Ovcinnikova.pdf)
