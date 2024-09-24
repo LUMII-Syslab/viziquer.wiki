@@ -1,10 +1,10 @@
 The ViziQuer tool uses the schema of a data endpoint both for its visualization and for auto-completion support in the visual query creation.
 
-The schema can be obtained from the SPARQL endpoint by the ![OBIS Schema Extractor](https://github.com/LUMII-Syslab/OBIS-SchemaExtractor) tool that produces the schema in a custom .JSON file format.
+The schema can be obtained from the SPARQL endpoint by the [OBIS Schema Extractor](https://github.com/LUMII-Syslab/OBIS-SchemaExtractor) tool that produces the schema in a custom .JSON file format.
 
 ## Schema Extractor
 
-To install and run ![OBIS Schema Extractor](https://github.com/LUMII-Syslab/OBIS-SchemaExtractor), follow the (simple) instructions from the tool's GitHub repository.
+To install and run [OBIS Schema Extractor](https://github.com/LUMII-Syslab/OBIS-SchemaExtractor), follow the (simple) instructions from the tool's GitHub repository.
 
 The schema extractor calculates class-to-property relations, as well as other schema aspects, if instructed so by the parameters (to be entered in the swagger environment). 
 Some hints regarding the parameter usage:
