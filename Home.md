@@ -14,6 +14,7 @@ It allows users to visually construct and execute rich SPARQL queries.
 - [[Creating Visual Queries]]
 - [[Visual Schema Diagrams]]
 - [[Visualizing SPARQL Queries]]
+- [[Schema Extraction]]
 
 ## Advanced Topics
 
