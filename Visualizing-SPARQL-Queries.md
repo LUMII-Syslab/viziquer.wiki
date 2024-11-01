@@ -45,8 +45,11 @@ ViziQuer will display a visualization of this SPARQL query (in ViziQuer notation
 The resulting visual SPARQL query can be executed by right-clicking or Ctrl-clicking on the main query node (displayed in orange) and choosing the "Execute SPARQL" menu option. *This will only work if the Project settings contain the URL of the SPARQL server.*
 
 ---
-The SPARQL query visualization functionality is described in ["Visual presentation of SPARQL Queries in ViziQuer"](http://ceur-ws.org/Vol-3023/paper12.pdf):
-[Čerāns K., Ovčiņņikova J., Grasmanis M, Lāce L. and Romāne A. Visual Presentation of SPARQL Queries in ViziQuer ](http://ceur-ws.org/Vol-3023/paper12.pdf) In Voila!2021, [CEUR Workshop Proceedings, Vol.3023](http://ceur-ws.org/Vol-3023/)
+
+> The SPARQL query visualization functionality is described in ["Visual presentation of SPARQL Queries in ViziQuer"](http://ceur-ws.org/Vol-3023/paper12.pdf):
+>
+> [Čerāns K., Ovčiņņikova J., Grasmanis M, Lāce L. and Romāne A. Visual Presentation of SPARQL Queries in ViziQuer ](http://ceur-ws.org/Vol-3023/paper12.pdf) In Voila!2021, [CEUR Workshop Proceedings, Vol.3023](http://ceur-ws.org/Vol-3023/)
+
 ---
 
 It is also possible to use the **SPARQL visualization functionality** without logging in and to integrate the ViziQuer visualizer with other tools.
