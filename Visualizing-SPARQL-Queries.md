@@ -46,13 +46,13 @@ The resulting visual SPARQL query can be executed by right-clicking or Ctrl-clic
 
 ---
 
-> The SPARQL query visualization functionality is described in ["Visual presentation of SPARQL Queries in ViziQuer"](http://ceur-ws.org/Vol-3023/paper12.pdf):
+> The **SPARQL query visualization functionality** is described in ["Visual presentation of SPARQL Queries in ViziQuer"](http://ceur-ws.org/Vol-3023/paper12.pdf):
 >
 > [Čerāns K., Ovčiņņikova J., Grasmanis M, Lāce L. and Romāne A. Visual Presentation of SPARQL Queries in ViziQuer ](http://ceur-ws.org/Vol-3023/paper12.pdf) In Voila!2021, [CEUR Workshop Proceedings, Vol.3023](http://ceur-ws.org/Vol-3023/)
 
 ---
 
-It is also possible to use the **SPARQL visualization functionality** without logging in and to integrate the ViziQuer visualizer with other tools.
+It is also possible to use the SPARQL visualization functionality **without logging** in and to **integrate the ViziQuer visualizer** with other tools.
 
 > [ViziQuer + Sparklis integration](http://viziquer.lumii.lv/sparklis/) is an example of how the ViziQuer visualization functionality can be embedded in and integrated with other software using its API.
 >
