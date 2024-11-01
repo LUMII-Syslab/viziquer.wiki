@@ -8,18 +8,6 @@ To start the visualization process:
 1. Log in to https://viziquer.app/
 1. Enter a ViziQuer diagram view in a new or an existing Project.
 
----
-
-It is also possible to use the **SPARQL visualization functionality** without logging in and to integrate the ViziQuer visualizer with other tools.
-
-> [ViziQuer + Sparklis integration](http://viziquer.lumii.lv/sparklis/) is an example of how the ViziQuer visualization functionality can be embedded in and integrated with other software using its API.
->
-> For additional information on how to integrate ViziQuer with other tools see ["Integrating Sparklis and ViziQuer for Enhanced SPARQL Querying and Visualization"](https://ceur-ws.org/Vol-3508/paper4.pdf):
->
-> Bojārs U., Ovčiņņikova J., Lāce L., Sproģis A., Grasmanis M., Čerāns K. Integrating Sparklis and ViziQuer for Enhanced SPARQL Querying and Visualization (2023). CEUR Workshop Proceedings, 3508, pp. 41-48.
-
----
-
 ## 1. Select a Project and a Diagram
 
 Choose an existing Project or create a new Project to work with. 
@@ -55,6 +43,18 @@ ViziQuer will display a visualization of this SPARQL query (in ViziQuer notation
 &nbsp;
 
 The resulting visual SPARQL query can be executed by right-clicking or Ctrl-clicking on the main query node (displayed in orange) and choosing the "Execute SPARQL" menu option. *This will only work if the Project settings contain the URL of the SPARQL server.*
+
+---
+
+It is also possible to use the **SPARQL visualization functionality** without logging in and to integrate the ViziQuer visualizer with other tools.
+
+> [ViziQuer + Sparklis integration](http://viziquer.lumii.lv/sparklis/) is an example of how the ViziQuer visualization functionality can be embedded in and integrated with other software using its API.
+>
+> For additional information on how to integrate ViziQuer with other tools see ["Integrating Sparklis and ViziQuer for Enhanced SPARQL Querying and Visualization"](https://ceur-ws.org/Vol-3508/paper4.pdf):
+>
+> Bojārs U., Ovčiņņikova J., Lāce L., Sproģis A., Grasmanis M., Čerāns K. Integrating Sparklis and ViziQuer for Enhanced SPARQL Querying and Visualization (2023). CEUR Workshop Proceedings, 3508, pp. 41-48.
+
+---
 
 ---
 
