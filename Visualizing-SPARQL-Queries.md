@@ -5,7 +5,7 @@ ViziQuer can also be used for visualizing existing SPARQL queries.
 By using this function you can convert a SPARQL query into its **visual representation** in the ViziQuer notation. This guide explains how to do it.
 
 To start the visualization process:
-1. Log in to https://viziquer.app/
+1. Log in to [ViziQuer Playground](https://viziquer.app/), or your local ViziQuer environment
 1. Enter a ViziQuer diagram view in a new or an existing Project.
 
 ## 1. Select a Project and a Diagram
