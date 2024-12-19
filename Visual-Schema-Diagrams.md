@@ -39,13 +39,15 @@ The diagram creation is done by 'Create Schema diagram' button, after what you n
 The placement of elements in the schema diagram after its initial positioning needs to be manually tuned (moving the elements around using click-and-drag mouse action). Resizing of elements is possible, as well. Most of the diagram contents can be freely edited.
 
 Suggestions:
-- It is recommended to try to minimize the line crossings in the diagram by re-routing certain lines along another trajectory.
+- It is recommended to try to minimize the line crossings in the diagram by re-routing certain lines along another trajectory (this can considerably improve the appearance)
 - It is possible to manually adjust the line endings to be attached also to top and bottom edges of the nodes; it might be worthwhile to use this for a limited number of edges entering each node (the automated placement uses only left and right sides not to grow the node boxes along the horizontal dimension).
-- If certain label on the diagram is too long, it can be manually split into several lines using Shift-Enter in the label text in the diagram property pane.
+- If certain label on the diagram is too long (this can especially apply to line labels), it can be manually split into several lines using Shift-Enter in the label text in the diagram property pane.
+
+Side note: if you can access the data schema database (e.g., using a local installation of ViziQuer and DSS, either standalone, or as a part of ViziQuer Tools), you can provide your versions of the namespace prefix forms, as well as the display names of the classes and properties by directly editing the respective database tables (ns, classes, properties).
 
 The diagrams with up to 50 nodes can be generally expected to allow for reasonable positioning (sometimes these are 70 nodes, sometimes the positioning of a diagram with 40 or even 30 nodes would not be easy; this depends on the edge structure in the diagram).
 
-If you find that the positioning of a diagram is going to too hard, consider creating a smaller one (there can be multiple diagrams of the same data schema).
+If you find that the positioning of a diagram is going to be too hard, consider creating a smaller one (there can be multiple diagrams of the same data schema).
 
 Export of the diagram as a picture is currently to be done by taking a screenshot (resize the diagram to 100%, then refresh the window, then take the screenshot for the best legibility).
 
