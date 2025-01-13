@@ -10,9 +10,13 @@ You can use ViziQuer on [ViziQuer Playground](https://viziquer.app/), or create 
 
 To start using ViziQuer log in to [ViziQuer Playground](https://viziquer.app/) (or to your local installation).
 
-Sign up if you do not have an account yet (any e-mail-like string will work as an account name, e-mail verification is not performed).
+Sign up if you do not have an account yet (any e-mail-like string currently works as an account name, e-mail verification is not performed, still we recommend using existing email addresses).
 
-Next, you will see the "Projects" screen (this screen can also be accessed by choosing "Projects" in the left sidebar) where you can start a new Project or explore your existing Projects.
+![Ekrānuzņēmums 2025-01-13 152705](https://github.com/user-attachments/assets/42a94157-cfcb-45be-9cec-708fc3b2f849)
+
+Fill in all fields to have the "Sign up" button enabled. After the sign-up, click the "Home" button to get to the sign-in dialogue, where you can use the created credentials.
+
+After the sign-in, you will see the "Projects" screen (this screen can also be accessed by choosing "Projects" in the left sidebar) where you can start a new Project or explore your existing Projects.
 
 ## Working with Projects
 
