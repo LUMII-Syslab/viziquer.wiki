@@ -25,7 +25,7 @@ It allows users to visualize the data schema diagrams and visually construct and
 
 ## References
 
-If you want to refer to ViziQuer please cite the following publication:
+If you want to refer to ViziQuer tool, please cite the following publication:
 
 K. Cerans, A. Sostaks, U. Bojars, J. Ovcinnikova, L. Lace, M. Grasmanis, A. Romane, A. Sprogis and J. Barzdins. *ViziQuer: a Web-based Tool for Visual Diagrammatic Queries over RDF Data*. In The Semantic Web: ESWC 2018 Satellite Events, Springer Verlag Lecture Notes in Computer Science, Vol.11155, pp.158-163 ([PDF](https://viziquer.lumii.lv/papers/2018_ESWC_ViziQuer_Demo.pdf)).
 
@@ -40,6 +40,8 @@ K. Cerans, A. Sostaks, U. Bojars, J. Ovcinnikova, L. Lace, M. Grasmanis, A. Roma
 	doi = {10.1007/978-3-319-98192-5_30}
 }
 ```
+Regarding the ViziQuer notation, please cite:
+J. Ovčiņņikova, A. Šostaks, K. Čerāns. [Visual Diagrammatic Queries in ViziQuer: Overview and Implementation](https://www.bjmc.lu.lv/fileadmin/user_upload/lu_portal/projekti/bjmc/Contents/11_2_07_Ovcinnikova.pdf). Baltic J. Modern Computing, Vol. 11 (2023), No. 2, 317-350.
 
 A detailed list of ViziQuer publications can be found on the [ViziQuer project page](https://viziquer.lumii.lv/).
 
