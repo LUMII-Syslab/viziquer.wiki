@@ -37,9 +37,9 @@ Here you can:
 
 If you want to create new queries (to the Europeana SPARQL endpoint in this case) you can choose to work either in an existing diagram, or in a new diagram (choose the "New Working Area" diagram or click the "New diagram" button).
 
-See ["Create a new diagram"](https://github.com/LUMII-Syslab/viziquer/wiki/Creating-a-New-Project#4-create-a-new-diagram) for more information about creating new queries.
+See [[Creating Visual Queries]] for more information about creating new queries.
 
-Another option is exploring the queries predefined in the sample project. The Europeana project offers two diagrams: "Example (Europeana PRO)" and "Initial_Example_Analyzed".
+Another option is exploring the queries provided in the sample project. The Europeana project offers two diagrams: "Example (Europeana PRO)" and "Initial_Example_Analyzed".
 
 Let's select the diagram **"Initial_Example_Analyzed"**.
 
