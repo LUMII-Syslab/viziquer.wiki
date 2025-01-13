@@ -12,6 +12,8 @@ The project export can be used for backup purposes, as well as for transferring 
 
 # Project Import
 
+To create a working project by means of the project import, please make sure that a corresponding data schema (DSS schema) needed for the project is available on the ViziQuer data server (by importing the project back to the same server, where it has been exported from, the data schema most likely will be there, if it is not explicitly deleted).
+
 An exported project file can be imported into ViziQuer in the following two steps:
 1) Create a new project (no need to specify any particular data schema, it is going to be overriden), and
 2) In the Diagrams view of the project activate the Upload Project icon
