@@ -16,6 +16,7 @@ It allows users to visualize the data schema diagrams and visually construct and
 - [[Creating Visual Queries]]
 - [[Visualizing SPARQL Queries]]
 - [[Public Diagrams]]
+- [[Import and Export]]
 
 ## Advanced Topics
 
