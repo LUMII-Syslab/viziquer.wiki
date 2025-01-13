@@ -1,13 +1,10 @@
 # Getting Started
 
-You can start using ViziQuer on [ViziQuer Playground](https://viziquer.app/) by:
+To start using visual schema drawing and query creation functionality of ViziQuer, a user environment needs to be created and the user needs to log into the server.
 
-* [[Creating a New Project]], or
-* following the [[Exploring ViziQuer Projects]] guide.
+The use of the server without the log in functionality is available in the [[Public Diagrams]] context, where the visual query creation and SPARQL Query visualization (but not the visual schema diagrams) are available.
 
-Construct visual SPARQL queries by using the [ViziQuer visual notation](https://viziquer.lumii.lv/DBPedia_ShortIntro.pdf). You may find additional information about it in the [ViziQuer User Guide](https://viziquer.lumii.lv/VQ_UserManual.pdf).
-
-You may also install ViziQuer locally.
+You can use ViziQuer on [ViziQuer Playground](https://viziquer.app/), or create a [[Local Installation]] of ViziQuer (either using [ViziQuer Tools](https://github.com/LUMII-Syslab/viziquer-tools) Docker environment, or doing a manual installation).
 
 ## Logging in to ViziQuer
 
@@ -17,7 +14,36 @@ Sign up if you do not have an account yet (any e-mail-like string will work as a
 
 Next, you will see the "Projects" screen (this screen can also be accessed by choosing "Projects" in the left sidebar) where you can start a new Project or explore your existing Projects.
 
-## Knowledge Graph Schemas
+## Working with Projects
+
+In the "Projects" window you can access all projects that you have created. 
+
+To create a new project, follow [[Creating a New Project]] guide, or start with [[Exploring Sample Projects]] to work through some predefined query examples.
+
+Any project needs to be associated with a data schema (DSS Schema) that is stored on a dedicated DSS Server alongside ViziQuer and is used as information source for the [[Visual Data Schema Diagrams]] and for visual query auto-completion ([[Creating Visual Queries]]).
+
+## Project Diagrams
+
+Currently there are two types of visual diagrams in ViziQuer:
+- "Data Schema", and 
+- "Query".
+
+The data schema diagrams are typically created automatically from the data schema associated with the project (the schema fragments and some diagram construction parameters can be specified by the user; the schema can be visually tuned after its creation). There can be several schema diagrams in a project, built according to different parameter sets. See [[Visual Data Schema Diagrams]] for details.
+
+The visual query diagrams are created explicitly by the user (New Diagram button in the "Diagrams" window (main window) of the project, followed by the choice of "Query" as the diagram type). Examples of existing query diagrams can be looked at by [[Exploring Sample Projects]] on [ViziQuer Playground](https://viziquer.app/).
+
+Visual query diagrams allow both:
+- [[Creating Visual Queries]], and
+- [[Visualizing SPARQL Queries]].
+
+Visualizing SPARQL Queries is possible also in the [[Public Diagrams]] context.
+
+Information about visual query construction is also available in legacy materials:
+- [ViziQuer visual notation](https://viziquer.lumii.lv/DBPedia_ShortIntro.pdf) and
+- [ViziQuer User Guide](https://viziquer.lumii.lv/VQ_UserManual.pdf).
+
+
+# Knowledge Graph Schemas
 
 To facilitate the construction of visual queries, ViziQuer requires knowledge of the schema (including classes, properties, etc.) of the SPARQL endpoint. Several schemas from popular knowledge graphs are already preloaded on [ViziQuer Playground](https://viziquer.app/) and are immediately available for use.
 
