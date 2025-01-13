@@ -10,12 +10,12 @@ It allows users to visualize the data schema diagrams and visually construct and
 ## Using ViziQuer
 
 - [[Getting Started]]
-- [[Public Diagrams]]
 - [[Exploring Sample Projects]]
 - [[Creating a New Project]]
-- [[Visual Schema Diagrams]]
+- [[Visual Data Schema Diagrams]]
 - [[Creating Visual Queries]]
 - [[Visualizing SPARQL Queries]]
+- [[Public Diagrams]]
 
 ## Advanced Topics
 
