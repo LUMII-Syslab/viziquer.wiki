@@ -1,4 +1,6 @@
-To start visual query creation, create a new query diagram first. For that, in the project diagrams view, click on the "New diagram" button, choose 'Query' as the diagram type and enter the name of the new diagram.
+Visual query creation is available in the context of ViziQuer Projects. See [[Creating a New Project]] for a new project creation and [[Exploring Sample Projects]], if you want to start with some predefined project contents.
+
+To start visual query creation, create a new query diagram first. For that, in the project diagrams view (the main window for the project), click on the "New diagram" button, choose 'Query' as the diagram type and enter the name of the new diagram.
 
 # Create Visual Queries
 
