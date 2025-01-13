@@ -32,7 +32,7 @@ Currently there are two types of visual diagrams in ViziQuer:
 - "Data Schema", and 
 - "Query".
 
-The data schema diagrams are typically created automatically from the data schema associated with the project (the schema fragments and some diagram construction parameters can be specified by the user; the schema can be visually tuned after its creation). There can be several schema diagrams in a project, built according to different parameter sets. See [[Visual Data Schema Diagrams]] for details.
+The data schema diagrams are typically created automatically from the data schema associated with the project (use the "Data Schema" button in the main project's view; the schema fragments and some diagram construction parameters can be specified by the user; the schema can be visually tuned after its creation). There can be several schema diagrams in a project, built according to different parameter sets. See [[Visual Data Schema Diagrams]] for details.
 
 The visual query diagrams are created explicitly by the user (New Diagram button in the "Diagrams" window (main window) of the project, followed by the choice of "Query" as the diagram type). Examples of existing query diagrams can be looked at by [[Exploring Sample Projects]] on [ViziQuer Playground](https://viziquer.app/).
 
