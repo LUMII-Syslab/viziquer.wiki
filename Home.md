@@ -40,7 +40,9 @@ K. Cerans, A. Sostaks, U. Bojars, J. Ovcinnikova, L. Lace, M. Grasmanis, A. Roma
 	doi = {10.1007/978-3-319-98192-5_30}
 }
 ```
+
 Regarding the ViziQuer notation, please cite:
+
 J. Ovčiņņikova, A. Šostaks, K. Čerāns. [Visual Diagrammatic Queries in ViziQuer: Overview and Implementation](https://www.bjmc.lu.lv/fileadmin/user_upload/lu_portal/projekti/bjmc/Contents/11_2_07_Ovcinnikova.pdf). Baltic J. Modern Computing, Vol. 11 (2023), No. 2, 317-350.
 
 A detailed list of ViziQuer publications can be found on the [ViziQuer project page](https://viziquer.lumii.lv/).
