@@ -13,7 +13,7 @@ The second option may be more convenient:
 
 Both options follow the same architecture and both of them require obtaining the data schemas that are used to support the schema diagrams and visual query auto-completion in the ViziQuer tool (cf. [[Schema Extraction]]).
 
-There are known clones of the [ViziQuer Tools](https://github.com/LUMII-Syslab/viziquer-tools) repository:
+There are known clones of the [ViziQuer Tools](https://github.com/LUMII-Syslab/viziquer-tools) repository involving pre-built data schemas that are made ready for usage by the user projects:
 - [ViziQuer Tools LOD24](https://github.com/LUMII-Syslab/viziquer-tools-lod24) involving schemas of 24 prominent Linked Open Data data sets, and
 - [ViziQuer Tools KG](https://github.com/LUMII-Syslab/viziquer-tools-kg) involving examples of using ViziQuer internal structures as Knowledge Graph.
 
