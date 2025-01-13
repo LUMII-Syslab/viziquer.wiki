@@ -2,6 +2,8 @@
 
 This guide explains users how to explore sample projects provided on [ViziQuer Playground](https://viziquer.app). Sample projects can be installed on local installation, as well, as described in [[Local Installation]].
 
+For exploration of projects that are provided as .json files outside the visual environment, consult 'Project Import' section of [[Import and Export]].
+
 For the rest of this guide we will use the **Europeana sample project**.
 
 To start using ViziQuer log in to [ViziQuer Playground](https://viziquer.app), see [[Getting Started]] for the login guidelines, if needed.
