@@ -1,28 +1,32 @@
-# Exploring ViziQuer Projects
+# Exploring Sample Projects
 
-This guide explains users how to start using ViziQuer and how to explore sample projects provided with ViziQuer.
+This guide explains users how to explore sample projects provided on [ViziQuer Playground](https://viziquer.app). Sample projects can be installed on local installation, as well, as described in [[Local Installation]].
 
 For the rest of this guide we will use the **Europeana sample project**.
 
-To start using ViziQuer log in to https://viziquer.app/
+To start using ViziQuer log in to [ViziQuer Playground](https://viziquer.app), see [[Getting Started]] for the login guidelines, if needed.
 
-## 1. Create a new project
+## 1. Create a new sample project
 
 On the "Projects" screen, click the "New project" button and the "Create project" form will appear. 
 
 In the "Create project" form you can choose: 
-- to start an empty project or
-- to initialize your project by using a predefined configuration (e.g., 'Initialise by DBPedia sample project' or 'Initialise by Europeana sample project).
+- to start an empty project (by providing the project's name, or DSS schema information; see [[Creating a New Project]]), or
+- to initialize your project by using a predefined configuration and diagram examples (e.g., 'Initialise by DBPedia sample project' or 'Initialise by Europeana sample project').
 
 <img alt="Screenshot: ViziQuer create project screen" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/832d4929-915d-4f93-b113-821c34550926" height=600>
 
+To explore the sample projects, choose the second option (initialize by some sample project).
+
 For the rest of this document we will use the **Europeana sample project**. Create a new project, choosing the "Initialise by Europeana sample project" option (radio button), and proceed to the next step.
+
+The sample project shall be created as a new project, with the contents copied from the original sample project, so you shall have full query execution, diagram creation and editing rights over it.
 
 If you wish to create an empty project instead, fill in at least the project Name field and click "OK". See [[Creating a New Project]] for more information.
 
 ## 2. Select a diagram
 
-Click on the newly created Project and you will see the **Diagrams view**. Choose a diagram to work with.
+Clicking on the newly created Project will bring you into the **Diagrams view** of the project. Please be patient with the initial loading of the project, especially in the case of larger project diagrams. Choose a diagram to work with.
 
 Here you can: 
 - explore the example queries included in the sample project
@@ -31,7 +35,7 @@ Here you can:
 <img width="700" alt="ViziQuer diagrams view" src="https://github.com/LUMII-Syslab/viziquer/assets/39945/9a5e2c44-0e64-4e77-b3aa-6ebac112f76e">
 
 
-If you want to create new queries (to the Europeana SPARQL endpoint in this case) you can choose to work in a new diagram (choose the "New Working Area" diagram or click the "New diagram" button).
+If you want to create new queries (to the Europeana SPARQL endpoint in this case) you can choose to work either in an existing diagram, or in a new diagram (choose the "New Working Area" diagram or click the "New diagram" button).
 
 See ["Create a new diagram"](https://github.com/LUMII-Syslab/viziquer/wiki/Creating-a-New-Project#4-create-a-new-diagram) for more information about creating new queries.
 
@@ -69,7 +73,7 @@ Query results:
 
 ## Additional Information
 
-- [ViziQuer project page](https://viziquer.lumii.lv/)
+- Consider Wiki [[Home]] for further options in visual schema drawing and visual query creation.
 
 
 
