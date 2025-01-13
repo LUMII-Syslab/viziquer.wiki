@@ -11,7 +11,7 @@ It allows users to visualize the data schema diagrams and visually construct and
 
 - [[Getting Started]]
 - [[Public Diagrams]]
-- [[Exploring ViziQuer Projects]]
+- [[Exploring Sample Projects]]
 - [[Creating a New Project]]
 - [[Visual Schema Diagrams]]
 - [[Creating Visual Queries]]
