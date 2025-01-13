@@ -43,9 +43,3 @@ Upon the successful installation (in either option) and startup (either as a doc
 Note that the first user to sign up to the new instance will get administrator rights (the rights to manage tool configurations).
 
 After the sign up and sign in, the user can create projects ([[Creating a New Project]]) and work with schema diagrams and queries therein (cf. Wiki [Home](https://github.com/LUMII-Syslab/viziquer/wiki/Home) for available options described).
-
-## Additional Information
-
-Information about the architecture of the ViziQuer tool can be found at:
-
-* J. Ovčiņņikova, A. Šostaks, K. Čerāns. *[Visual Diagrammatic Queries in ViziQuer: Overview and Implementation](https://www.bjmc.lu.lv/fileadmin/user_upload/lu_portal/projekti/bjmc/Contents/11_2_07_Ovcinnikova.pdf)*. Baltic J. Modern Computing, Vol. 11 (2023), No. 2, 317-350.
