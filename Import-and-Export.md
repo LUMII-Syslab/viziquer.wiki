@@ -1,6 +1,6 @@
 # Project Export
 
-A project (see [[Create a New Project]]) in ViziQuer can be exported to a .json file (Download Project icon in the Diagrams view). 
+A project (see [[Creating a New Project]]) in ViziQuer can be exported to a .json file (Download Project icon in the Diagrams view). 
 
 ![Ekrānuzņēmums 2025-01-13 140750](https://github.com/user-attachments/assets/8979fb2c-b2e2-4b59-bae9-357a677fe965)
 
