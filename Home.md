@@ -13,6 +13,7 @@ It allows users to visualize the data schema diagrams and visually construct and
 - [[Exploring Sample Projects]]
 - [[Creating a New Project]]
 - [[Visual Data Schema Diagrams]]
+- [[Schema Diagram Fragments]]
 - [[Creating Visual Queries]]
 - [[Visualizing SPARQL Queries]]
 - [[Public Diagrams]]
@@ -41,7 +42,7 @@ K. Cerans, A. Sostaks, U. Bojars, J. Ovcinnikova, L. Lace, M. Grasmanis, A. Roma
 }
 ```
 
-Regarding the ViziQuer notation, please cite:
+Regarding the ViziQuer visual query notation, please cite:
 
 J. Ovčiņņikova, A. Šostaks, K. Čerāns. [Visual Diagrammatic Queries in ViziQuer: Overview and Implementation](https://www.bjmc.lu.lv/fileadmin/user_upload/lu_portal/projekti/bjmc/Contents/11_2_07_Ovcinnikova.pdf). Baltic J. Modern Computing, Vol. 11 (2023), No. 2, 317-350.
 
