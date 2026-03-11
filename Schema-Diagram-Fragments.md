@@ -20,9 +20,13 @@ After diagram creation, you can rearrange boxes and lines in any way. We will de
 
 <img width="1224" height="755" alt="image" src="https://github.com/user-attachments/assets/9b4c13fd-2b9d-44fa-b206-602131f06094" />
 
+## Expanding the Fragment
+
 Now, to dynamically expand the fragment, you can right-click on any node, which opens the context menu. Click on "Explore", this will open the "Add Link" dialog. We will explore more connections that are related to the _:Athlete_ class.
 
 <img width="331" height="317" alt="image" src="https://github.com/user-attachments/assets/7f15df63-2194-4f83-a8c9-2ed43b1f96fb" />
+
+### Adding Classes
 
 The "Add Link" dialog offers to browse possible connections. You can scroll down, add more or search through them. Some classes are automatically offered upon opening the dialog, but you may press the ".." button next to the class to choose a different one or add more.
 
@@ -36,6 +40,8 @@ Similarly to the "Add Link" dialog, you can choose one or more classes here and 
 
 <img width="542" height="603" alt="image" src="https://github.com/user-attachments/assets/cfec2224-51be-4ab5-82be-990848ae5f3e" />
 
+### Managing Properties
+
 Under the "Properties" tab, you can filter out any properties that you do not wish to include with the new classes. By default, all properties are added when adding a new class, even if some were not added initially. We can search for the same Wikipedia properties that we did not add earlier, by moving them to the "Rest properties" column, they will not be added to the diagram.
 
 <img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/2eb24813-b706-448e-8ee7-79fd76977554" />
@@ -43,6 +49,8 @@ Under the "Properties" tab, you can filter out any properties that you do not wi
 Clear the search bar to see all properties.
 
 <img width="512" height="500" alt="image" src="https://github.com/user-attachments/assets/87f26550-44f8-4d6c-a491-d08b8959e6a0" />
+
+## Final Diagram
 
 Check the connections you wish to include in the diagram with the corresponding classes and click "Ok". This will add the classes to the diagram. This may take a second, especially if adding multiple classes at once. The diagram nodes can be moved around to improve legibility. This is the final diagram, which is more focused on the user's scope of interest:
 
