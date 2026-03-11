@@ -5,6 +5,7 @@ Editing of data schema fragments is available in the context of a ViziQuer proje
 An initial fragment can be created within the Data Schema creation flow, learn more about creating and fine-tuning a data schema [here](https://github.com/LUMII-Syslab/viziquer/wiki/Visual-Data-Schema-Diagrams). 
 
 To create the fragment, open the Data Schema dialog by pressing the button "Data Schema", which can be found in the "Diagrams" tab. 
+
 <img width="353" height="158" alt="image" src="https://github.com/user-attachments/assets/750d1ab7-a389-435a-9dc7-c64cfe93a27f" />
 
 In the dialog, choose one or more focus classes, whose surrounding context you are interested in. In this example, we will use the _DBpedia_Small_ DSS data schema, and for our focus class we wil use _:Athlete_. To be able to freely move classes between the boxes, make sure the "Manual classes and properties selection" box is checked. As well as choosing the classes for the diagram, you can choose which properties to include. We will exclude properties that mainly describe the Wikipedia page structure. In order to extract a fragment, click the "Fragment computation options" button, which also reveals configuration options. We will increase the maximum size to 12 classes. 
@@ -25,11 +26,11 @@ Now, to dynamically expand the fragment, you can right-click on any node, which 
 
 The "Add Link" dialog offers to browse possible connections. You can scroll down, add more or search through them. Some classes are automatically offered upon opening the dialog, but you may press the ".." button next to the class to choose a different one or add more.
 
-<img width="744" height="837" alt="image" src="https://github.com/user-attachments/assets/0597d425-a281-4934-8a0d-7945d2d0bccf" />
+<img width="450" height="500" alt="image" src="https://github.com/user-attachments/assets/0597d425-a281-4934-8a0d-7945d2d0bccf" />
 
 By searching for "league" we get these connections. Let us choose to explore, what classes can be found via the _:league_ connection. 
 
-<img width="744" height="533" alt="image" src="https://github.com/user-attachments/assets/912d40cf-f0c3-4311-a68d-986db0660132" />
+<img width="512" height="500" alt="image" src="https://github.com/user-attachments/assets/912d40cf-f0c3-4311-a68d-986db0660132" />
 
 Similarly to the "Add Link" dialog, you can choose one or more classes here and search through them.
 
@@ -37,11 +38,11 @@ Similarly to the "Add Link" dialog, you can choose one or more classes here and 
 
 Under the "Properties" tab, you can filter out any properties that you do not wish to include with the new classes. By default, all properties are added when adding a new class, even if some were not added initially. We can search for the same Wikipedia properties that we did not add earlier, by moving them to the "Rest properties" column, they will not be added to the diagram.
 
-<img width="744" height="580" alt="image" src="https://github.com/user-attachments/assets/2eb24813-b706-448e-8ee7-79fd76977554" />
+<img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/2eb24813-b706-448e-8ee7-79fd76977554" />
 
 Clear the search bar to see all properties.
 
-<img width="744" height="587" alt="image" src="https://github.com/user-attachments/assets/87f26550-44f8-4d6c-a491-d08b8959e6a0" />
+<img width="512" height="500" alt="image" src="https://github.com/user-attachments/assets/87f26550-44f8-4d6c-a491-d08b8959e6a0" />
 
 Check the connections you wish to include in the diagram with the corresponding classes and click "Ok". This will add the classes to the diagram. This may take a second, especially if adding multiple classes at once. The diagram nodes can be moved around to improve legibility. This is the final diagram, which is more focused on the user's scope of interest:
 
