@@ -1,4 +1,4 @@
-Editing of data schema fragments is available in the context of a ViziQuer project. To learn how to create a new project, visit [Creating a New Project](https://github.com/LUMII-Syslab/viziquer/wiki/Creating-a-New-Project). A sample project is available **here**, learn more about importing a project [here](https://github.com/LUMII-Syslab/viziquer/wiki/Import-and-Export).
+Editing of data schema fragments is available in the context of a ViziQuer project. To learn how to create a new project, visit [Creating a New Project](https://github.com/LUMII-Syslab/viziquer/wiki/Creating-a-New-Project). A sample project is available [here](doc/demo/schema_fragments/flexible-schema-fragments-sample.json), learn more about importing a project [here](https://github.com/LUMII-Syslab/viziquer/wiki/Import-and-Export).
 
 ## Creating the Initial Fragment
 
