@@ -1,4 +1,4 @@
-Editing of data schema fragments is available in the context of a ViziQuer project. To learn how to create a new project, visit [Creating a New Project](https://github.com/LUMII-Syslab/viziquer/wiki/Creating-a-New-Project). A sample project is available [here](doc/demo/schema_fragments/flexible-schema-fragments-sample.json), learn more about importing a project [here](https://github.com/LUMII-Syslab/viziquer/wiki/Import-and-Export).
+Editing of data schema fragments is available in the context of a ViziQuer project – [open ViziQuer Playground](https://viziquer.app/). To learn how to create a new project, visit [Creating a New Project](https://github.com/LUMII-Syslab/viziquer/wiki/Creating-a-New-Project). A sample project is available [here](https://github.com/LUMII-Syslab/viziquer/blob/development/doc/demo/schema_fragments/flexible-schema-fragments-sample.json), learn more about importing a project [here](https://github.com/LUMII-Syslab/viziquer/wiki/Import-and-Export).
 
 ## Creating the Initial Fragment
 
@@ -55,8 +55,3 @@ Clear the search bar to see all properties.
 Check the connections you wish to include in the diagram with the corresponding classes and click "Ok". This will add the classes to the diagram. This may take a second, especially if adding multiple classes at once. The diagram nodes can be moved around to improve legibility. This is the final diagram, which is more focused on the user's scope of interest:
 
 <img width="1132" alt="image" src="https://github.com/user-attachments/assets/c0759e54-e6dd-4487-a1d9-f25152030f3d" />
-
-
-
-
-
