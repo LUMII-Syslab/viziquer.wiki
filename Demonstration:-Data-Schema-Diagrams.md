@@ -1,0 +1,15 @@
+## Background
+
+ViziQuer is a tool for visual exploration and queries over RDF datasets. It allows users to visualize the data schema diagrams and visually construct and execute rich SPARQL queries.
+
+- ViziQuer website: https://viziquer.lumii.lv/
+- ViziQuer Playground: https://viziquer.app/
+- ViziQuer wiki: https://github.com/LUMII-Syslab/viziquer/wiki/
+- Local setup options: https://github.com/LUMII-Syslab/viziquer-tools
+
+## Data Schema Diagrams
+
+### Preparation
+
+- Register the user at [[ViziQuer Playground]](https://viziquer.app/). 
+- Create a project (`New ViziQuer Project`), for the Demo choose `DBLP Demo` as the example project (Note: a new empty project can be opened with any of the provided schemas, search for the name in the `DSS Schema` field)
