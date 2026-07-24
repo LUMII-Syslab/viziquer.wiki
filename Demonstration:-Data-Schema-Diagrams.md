@@ -13,3 +13,19 @@ ViziQuer is a tool for visual exploration and queries over RDF datasets. It allo
 
 - Register the user at [[ViziQuer Playground]](https://viziquer.app/). 
 - Create a project (`New ViziQuer Project`), for the Demo choose `DBLP Demo` as the example project (Note: a new empty project can be opened with any of the provided schemas, search for the name in the `DSS Schema` field)
+
+### Explore (applies to the Demo project)
+
+- Click on any of the schema diagrams to explore them live in the tool environment. You can make changes to the diagrams. There are options for the data exploration from a class/node context in the diagram (work in progress)
+
+### Create a new schema diagram
+
+ToDo
+
+## DBLP Diagram Analysis
+
+ToDo
+
+## Diagrams for Other Schemas
+
+ToDo
