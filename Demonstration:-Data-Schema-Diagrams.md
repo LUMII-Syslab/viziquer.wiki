@@ -24,7 +24,9 @@ ToDo
 
 ## DBLP Diagram Analysis
 
-ToDo
+### Basic diagram with strong property merging
+
+<img width="1651" height="1453" alt="image" src="https://github.com/user-attachments/assets/b6ffc561-cc9e-4683-85ab-55aab3ffb64f" />
 
 ## Diagrams for Other Schemas
 
