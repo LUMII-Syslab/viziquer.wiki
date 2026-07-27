@@ -1,4 +1,4 @@
-## Background
+# Background
 
 ViziQuer is a tool for visual exploration and queries over RDF datasets. It allows users to visualize the data schema diagrams and visually construct and execute rich SPARQL queries.
 
@@ -7,34 +7,55 @@ ViziQuer is a tool for visual exploration and queries over RDF datasets. It allo
 - ViziQuer wiki: https://github.com/LUMII-Syslab/viziquer/wiki/
 - Local setup options: https://github.com/LUMII-Syslab/viziquer-tools
 
-## Data Schema Diagrams
+# Data Schema Diagrams
 
-### Preparation
+## Preparation
 
 - Register the user at [[ViziQuer Playground]](https://viziquer.app/). 
 - Create a project (`New ViziQuer Project`), for the Demo choose `DBLP Demo` as the example project (Note: a new empty project can be opened with any of the provided schemas, search for the name in the `DSS Schema` field)
 
-### Explore (applies to the Demo project)
+## Explore (applies to the Demo project)
 
 - Click on any of the schema diagrams to explore them live in the tool environment. You can make changes to the diagrams. There are options for the data exploration from a class/node context in the diagram (work in progress)
 
-### Create a new schema diagram
+## Create a new schema diagram
 
-ToDo
+On the basis of the (abstract) data schema attached to the project, it is possible to create multiple schema diagrams of varying scope (the entire schema, or some its fragment) and granularity (modes of grouping classes, inlining properties and showing (or not showing) non class-bound property sources and targets as nodes in the graph).
 
-## DBLP Diagram Analysis
+The schema creation panel is opened by 'Schema diagram' button in the project's main view 'Diagrams'. 
+
+### Classes and Properties
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ecdc0a50-62ed-4c00-9be5-ca4193d62e3c" />
+
+The class and property sliders allow for simple selection of largest classes and properties (for classes a metric combining the individual count and incoming triple count is offered by default, this can be changed, e.g. to the individual count only).
+
+Unchecking 'Simple top class selection' allows entering manual scope configuration mode, where the lists of included classes and properties can be adjusted.
+
+To include property source and/or target nodes in the diagram, check 'Non-class nodes'. The list of sources for "orphan" properties is added to the 'Remaining classes' tab; these sources can be manually moved to 'Selected classes' to include in the diagram creation.
+
+### Diagram Parameters
+
+Principal steering means for diagram creation is 'Merging strength', set by default to 'Basic (5)', allowing merging into single node of some classes with slightly different incoming and outgoing property characteristics (thereby loosing some information about exact property ascription to classes). Other options are 'No' (no merging at all), 'Equivalent classes' (only classes with equal attribute and line characteristics), 'Weak (2)', Strong (10)' and Strong (20)' (can be used as an initial try for larger schemas).
+
+The right-most column of parameters specify, when to show a property as a line in the diagram (opposed to in-lining both property ends), as well as whether to show the attribute and merged class lists in full.
+
+To specify creation of the initial DBLP schema diagram, keep 'Basic (5)' as the merging strength and on the right-most column set 'Lines with property no more than' to 4 (to force the visualization of rdf:type in in-lined form) and set 'Brief property lists' to 'No' (to avoid ellipsis ... in node class list and property list presentation); there is no need to touch the 'Extra parameters' tab.
+
+'Compute nodes' (optional) gives a pre-view of the diagram contents in the form, where the numbers of the nodes and lines can be seen, as well as the descriptions of contents of the nodes (press the button repeatedly to see the new contents after you have made the changes to the parameters). 'Create diagram' creates the visual presentation of the diagram.
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ec1dece9-10de-495b-bdad-abff19df76bb" />
+
+
+# DBLP Diagram Analysis
 
 ### Basic diagram with strong property target merging
 
 The following diagram is obtained from the schema diagram configuration dashboard by keeping 'Simple top class selection' checked to consider all classes in the endpoint and checking 'Non-class nodes' to include nodes corresponding to the property sources and targets in the diagram. 
 
-On the 'Diagram parameters' tab we keep 'Basic (5)' as the merging strength, but on the right-most column set 'Lines with property no more than' to 4 (to force the visualization of rdf:type in in-lined form) and set 'Brief property lists' to 'No' (to avoid ellipsis ... in node class list and property list presentation); there is no need to touch the 'Extra parameters' tab.
+On the 'Diagram parameters' tab we keep 'Basic (5)' as the merging strength and on the right-most column set 'Lines with property no more than' to 4 (to force the visualization of rdf:type in in-lined form) and set 'Brief property lists' to 'No' (to avoid ellipsis ... in node class list and property list presentation); there is no need to touch the 'Extra parameters' tab.
 
-'Compute nodes' (optional) gives a pre-view of the diagram contents in the form, where the numbers of the nodes and lines can be seen, as well as the descriptions of contents of the nodes (press the button repeatedly to see the new contents after you have made the changes to the parameters). 'Create diagram' creates the visual presentation of the diagram.
-
-<img width="70%" alt="image" src="https://github.com/user-attachments/assets/ec1dece9-10de-495b-bdad-abff19df76bb" />
-
-Initially, the diagram is auto-layout (try this in the live project), after what its positioning can be adapted (larger changes, including the element deletion, as well as insertion and updating are possible, as well).
+Initially, the diagram is auto-layout (try this in the live project), after what its positioning can be adapted (larger changes, including the element deletion, insertion and updating are possible, as well).
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/b6ffc561-cc9e-4683-85ab-55aab3ffb64f" />
 
