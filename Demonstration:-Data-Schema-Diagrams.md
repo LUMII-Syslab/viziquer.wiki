@@ -26,6 +26,16 @@ ToDo
 
 ### Basic diagram with strong property target merging
 
+The following diagram is obtained from the schema diagram configuration dashboard by keeping 'Simple top class selection' checked to consider all classes in the endpoint and checking 'Non-class nodes' to include nodes corresponding to the property sources and targets in the diagram. 
+
+On the 'Diagram parameters' tab we keep 'Basic (5)' as the merging strength, but on the right-most column set 'Lines with property no more than' to 4 (to force the visualization of rdf:type in in-lined form) and set 'Brief property lists' to 'No' (to avoid ellipsis ... in node class list and property list presentation); there is no need to touch the 'Extra parameters' tab.
+
+'Compute nodes' (optional) gives a pre-view of the diagram contents in the form, where the numbers of the nodes and lines can be seen, as well as the descriptions of contents of the nodes (press the button repeatedly to see the new contents after you have made the changes to the parameters). 'Create diagram' creates the visual presentation of the diagram.
+
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/ec1dece9-10de-495b-bdad-abff19df76bb" />
+
+Initially, the diagram is auto-layout (try this in the live project), after what its positioning can be adapted (larger changes, including the element deletion, as well as insertion and updating are possible, as well).
+
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/b6ffc561-cc9e-4683-85ab-55aab3ffb64f" />
 
 ### Diagram with weak property target merging 
