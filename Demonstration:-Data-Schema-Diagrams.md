@@ -38,14 +38,35 @@ To include property source and/or target nodes in the diagram, check 'Non-class 
 
 Principal steering means for diagram creation is 'Merging strength', set by default to 'Basic (5)', allowing merging into single node of some classes with slightly different incoming and outgoing property characteristics (thereby loosing some information about exact property ascription to classes). Other options are 'No' (no merging at all), 'Equivalent classes' (only classes with equal attribute and line characteristics), 'Weak (2)', Strong (10)' and Strong (20)' (can be used as an initial try for larger schemas).
 
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ec1dece9-10de-495b-bdad-abff19df76bb" />
+
 The right-most column of parameters specify, when to show a property as a line in the diagram (opposed to in-lining both property ends), as well as whether to show the attribute and merged class lists in full.
+
+The middle column deals with diagram presentation options (add all known super-classes to the classes in the selected fragment) as well as diagram presentation modes (add abstract super-classes, connect intersecting classes (may be interesting for finer class structure exploration) and use precomputed property ascription points in the diagram, or compute them anew from the schema structure data).
 
 To specify creation of the initial DBLP schema diagram, keep 'Basic (5)' as the merging strength and on the right-most column set 'Lines with property no more than' to 4 (to force the visualization of rdf:type in in-lined form) and set 'Brief property lists' to 'No' (to avoid ellipsis ... in node class list and property list presentation); there is no need to touch the 'Extra parameters' tab.
 
 'Compute nodes' (optional) gives a pre-view of the diagram contents in the form, where the numbers of the nodes and lines can be seen, as well as the descriptions of contents of the nodes (press the button repeatedly to see the new contents after you have made the changes to the parameters). 'Create diagram' creates the visual presentation of the diagram.
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ec1dece9-10de-495b-bdad-abff19df76bb" />
+### Extra Parameters
 
+The Extra Parameters allow for some further steering of the schema diagram creation.
+
+<img width="60%" alt="image" src="https://github.com/user-attachments/assets/987d1036-045d-4eae-90f2-04cfc4f14da1" />
+
+'Compact list of property target classes' allows introducing ellipsis ... when describing the "other end" nodes of an in-lined property end description.
+
+'Grouping size factor' accompanies merging strength from 'Diagram parameters' tab; a larger factor means larger hesitancy in merging together larger classes, if opposed to smaller classes of the same relative similarity/difference. 
+
+'Duplicate non-class links in attributes' introduces extra attributes into nodes that are copies of diagram lines leading to non-class bound property targets. If the user determines that the node presentation of this property target is not worth it, the node can be safely deleted, without loosing the information about the property presence in the data set.
+
+'Target merging' determines the strength of merging of property targets. 'Basic (sim > 0)' is the strongest merging options, where a transitive closure of the intersecting property ends is considered. 'Weak (sim > 1)' and 'Weak (sim > 2)' are weaker property target merging options.
+
+### Schema diagram creation process
+
+After setting up the parameters (and checking the node preview, if desired), the schema diagram is created by pressing the button 'Create schema diagram'.
+
+An auto-layout version of the schema diagram is created. For a better diagram visual quality, manual diagram re-positioning is usually helpful (this may range from small re-positioning of some visual out-liers to careful node positioning and line routing for publication-level quality).
 
 # DBLP Diagram Analysis
 
