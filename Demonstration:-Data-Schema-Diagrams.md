@@ -24,9 +24,14 @@ ToDo
 
 ## DBLP Diagram Analysis
 
-### Basic diagram with strong property merging
+### Basic diagram with strong property target merging
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/b6ffc561-cc9e-4683-85ab-55aab3ffb64f" />
+
+### Diagram with weak property target merging 
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/27161de3-822a-41ed-b193-2b93c7ebefe8" />
+
 
 ## Diagrams for Other Schemas
 
