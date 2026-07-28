@@ -125,7 +125,11 @@ In the case of large data schemas consider visualization of [schema fragments](#
 
 The data schema (abstract structure) has been extracted from https://qlever.dev/api/olympics on May 09, 2026. 
 
-The visual environment is available on https://viziquer.app, search for "olympics" in the DSS Schema field in the New Viziquer project dialogue. The positioning of the diagram after the auto-layout is easy (this can be a good first exercise in mastering the diagram positioning skill).
+The visual environment is available on https://viziquer.app, search for "olympics" in the DSS Schema field in the New Viziquer project dialogue. 
+
+Don't forget to check the 'Non-class-nodes' box in the schema diagram dialogue, followed by unchecking 'Simple top class selection' and transferring all found property sources from 'Remaining classes' list to 'Selected classes' list.
+
+The positioning of the diagram after the auto-layout is easy (this can be a good first exercise in mastering the diagram positioning skill).
 
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/1dc1802a-6dfe-47df-a76e-9774b6436065" />
 
@@ -133,7 +137,7 @@ The central source node keeps the diagram together. The data model designers are
 
 ## Aalto University SPARQL Endpoint
 
-In the following diagram of Aalto University institutional data (the schema extracted from https://data.aalto.fi/sparql on May 09, 2025) the property end presentation in a node form helps understanding the connection between bibo:Article and :Person .
+In the following diagram of Aalto University institutional data (the schema extracted from https://data.aalto.fi/sparql on May 09, 2026) the property end presentation in a node form helps understanding the connection between bibo:Article and :Person .
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e45c895f-3791-4420-8f0e-67f7ff0cdb2e" />
 
