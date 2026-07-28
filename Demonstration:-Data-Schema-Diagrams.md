@@ -104,6 +104,6 @@ The data schema has been extracted from https://qlever.dev/api/olympics .
 
 The visual environment is available on https://viziquer.app, search for "olympics" in the DSS Schema field in the New Viziquer project dialogue. The positioning of the diagram after the auto-layout is easy (this can be a good first exercise in mastering the diagram positioning skill).
 
-<img width="80%" alt="image" src="https://github.com/user-attachments/assets/1dc1802a-6dfe-47df-a76e-9774b6436065" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/1dc1802a-6dfe-47df-a76e-9774b6436065" />
 
 The central source node keeps the diagram together. The data model designers are free not to assign class information to all resources.
