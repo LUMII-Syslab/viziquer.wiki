@@ -95,7 +95,7 @@ Initially, the diagram is auto-layout (try this in the live project), after what
 
 ## Diagram with weak property target merging 
 
-The node _Target for sdo:url et. al._ in the basic schema diagram has performed merging of the transitive closure of overlapping property target ends; thereby linking together targets of properties that are not overlapping. The following weak target merging option provides a heuristics for reduced property end merging; still currently without strict guarantees that non-overlapping property ends shall not be brought together (the technical implementation of this feature can be added later for the sake of experimentation). 
+The node _Target for sdo:url et. al._ in the basic schema diagram has performed merging of the transitive closure of overlapping property target ends; thereby linking together also targets of properties that are not overlapping. The following weak target merging option provides a heuristics for reduced property end merging; still currently without strict guarantees that non-overlapping property ends shall not be brought together (the technical implementation of this feature can be added later for the sake of experimentation). 
 
 When splitting a transitive property end overlap closure, every involved property end (e.g., target) is attributed to one of the nodes; in all other nodes, where relevant, it is shown in the attribute notation.
 
@@ -116,6 +116,10 @@ Furthermore, rdf:type relation has been shown visually; since its targets, if an
 # Diagrams for Other Schemas
 
 We provide diagrams for other schemas. The diagrams can be reproduced live in [ViziQuer Playground](https://viziquer.app) environment. If the project with the diagram positioning is not supplied, create a project with the respective (abstract) data schema, then follow the steps of creating a new schema diagram (starting from the 'Schema Diagram' button) in the new project environment.
+
+The visual diagrams can be created also for other schemas available on [ViziQuer Playground](https://viziquer.app) (more than 200 unique data set schemas); for some of the schemas the class-based visualization conveys the data structure well, while for others the node-based property end visualizations are essential.
+
+In the case of large data schemas consider visualization of [schema fragments](#classes-and-properties).
 
 ## Olympics data (QLever demo endpoint)
 
