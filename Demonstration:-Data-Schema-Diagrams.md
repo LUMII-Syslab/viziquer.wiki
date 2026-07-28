@@ -110,7 +110,11 @@ The visual environment is available on https://viziquer.app, search for "olympic
 
 The central source node keeps the diagram together. The data model designers are free not to assign class information to all resources.
 
+### Aalto University SPARQL Endpoint
 
+In the following diagram of Aalto University institutional data (the schema extracted from https://data.aalto.fi/sparql on May 09, 2025) the property end presentation in a node form helps understanding the connection between bibo:Article and :Person .
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e45c895f-3791-4420-8f0e-67f7ff0cdb2e" />
 
 ### Ideal Protein Disorder Data
 
@@ -119,3 +123,15 @@ Core part of the https://ideal-rdf.dbcls.jp/sparql endpoint (schema extracted on
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/6e8e31cf-d450-4227-906d-00135f9215f9" />
 
 
+### Identifiers.org registry data schema
+
+Endpoint https://sparql.api.identifiers.org/sparql (schema extraction 09.05.2026)
+
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f83a8a15-61e3-4074-b149-f0bda34f63f5" />
+
+
+### European Skills and Occupations Registry
+
+The schema does not rely on the property end visualization, yet it has been very helpful in communicating the endpoint structure to the domain experts.
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e35fee19-9a68-466a-9ad9-56ee84ef5b4c" />
