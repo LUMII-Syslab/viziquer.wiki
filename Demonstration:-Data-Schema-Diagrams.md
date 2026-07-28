@@ -65,7 +65,7 @@ To specify creation of the initial DBLP schema diagram, keep 'Basic (5)' as the 
 
 The Extra Parameters allow for some further steering of the schema diagram creation.
 
-<img width="60%" alt="image" src="https://github.com/user-attachments/assets/987d1036-045d-4eae-90f2-04cfc4f14da1" />
+<img width="40%" alt="image" src="https://github.com/user-attachments/assets/987d1036-045d-4eae-90f2-04cfc4f14da1" />
 
 'Compact list of property target classes' allows introducing ellipsis ... when describing the "other end" nodes of an in-lined property end description.
 
@@ -94,6 +94,10 @@ Initially, the diagram is auto-layout (try this in the live project), after what
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/b6ffc561-cc9e-4683-85ab-55aab3ffb64f" />
 
 ## Diagram with weak property target merging 
+
+The node _Target for sdo:url et. al._ in the basic schema diagram has performed merging of the transitive closure of overlapping property target ends; thereby linking together targets of properties that are not overlapping. The following weak target merging option provides a heuristics for reduced property end merging; still currently without strict guarantees that non-overlapping property ends shall not be brought together (the technical implementation of this feature can be added later for the sake of experimentation). 
+
+When splitting a transitive property end overlap closure, every involved property end (e.g., target) is attributed to one of the nodes; in all other nodes, where relevant, it is shown in the attribute notation.
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/27161de3-822a-41ed-b193-2b93c7ebefe8" />
 
