@@ -9,18 +9,31 @@ ViziQuer is a tool for visual exploration and queries over RDF datasets. It allo
 
 # Data Schema Diagrams
 
+Quick Links: 
+[DBLP Schema Diagram Analysis](#dblp-diagram-analysis)
+[Other Schema Diagrams](#diagrams-for-other-schemas)
+
 ## Preparation
 
 - Register the user at [ViziQuer Playground](https://viziquer.app/). 
-- Create a project (`New ViziQuer Project`), for the Demo choose `DBLP Demo` as the example project (Note: a new empty project can be opened with any of the provided schemas, search for the name in the `DSS Schema` field)
+- Create a project (`New ViziQuer Project`)
+-- for the DBLP schema diagram Demo choose `DBLP Demo` as the example project in the project dialogue
+<img width="25%" alt="image" src="https://github.com/user-attachments/assets/2afe4cae-85d1-4bcd-976d-f677bcfe0a06" />
 
-## Explore (applies to the Demo project)
+-- for a new project, based on any schema that is available in the server instance ([ViziQuer Playground](https://viziquer.app/) in the demo case), search for the schema name in the 'DSS Schema' field.
+<img width="25%" alt="image" src="https://github.com/user-attachments/assets/30b96256-4756-49fd-8e67-ce7ef38364b4" />
 
-- Click on any of the schema diagrams to explore them live in the tool environment. You can make changes to the diagrams. There are options for the data exploration from a class/node context in the diagram (work in progress)
+To work with a project available on internet or the file system, start a new project first (with any settings), then upload the project file.
+
+## Explore (applies to a pre-built or imported project)
+
+- Click on any of the schema diagrams to explore them live in the tool environment. 
+- You can make changes to the diagrams. There are options for the data exploration from a class/node context in the diagram (work in progress)
+- The option of creating new schema and query diagrams applies also to pre-built or imported projects (you are working with copies of the projects).
 
 ## Create a new schema diagram
 
-On the basis of the (abstract) data schema attached to the project, it is possible to create multiple schema diagrams of varying scope (the entire schema, or some its fragment) and granularity (modes of grouping classes, inlining properties and showing (or not showing) non class-bound property sources and targets as nodes in the graph).
+On the basis of the (abstract) data schema attached to the project, it is possible to create multiple schema diagrams of varying scope (the entire schema, or some its fragment) and granularity (modes of grouping classes, in-lining properties and showing (or not showing) non class-bound property sources and targets as nodes in the graph).
 
 The schema creation panel is opened by 'Schema diagram' button in the project's main view 'Diagrams'. 
 
@@ -70,7 +83,7 @@ An auto-layout version of the schema diagram is created. For a better diagram vi
 
 # DBLP Diagram Analysis
 
-### Basic diagram with strong property target merging
+## Basic diagram with strong property target merging
 
 The following diagram is obtained from the schema diagram configuration dashboard by keeping 'Simple top class selection' checked to consider all classes in the endpoint and checking 'Non-class nodes' to include nodes corresponding to the property sources and targets in the diagram. 
 
@@ -80,11 +93,11 @@ Initially, the diagram is auto-layout (try this in the live project), after what
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/b6ffc561-cc9e-4683-85ab-55aab3ffb64f" />
 
-### Diagram with weak property target merging 
+## Diagram with weak property target merging 
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/27161de3-822a-41ed-b193-2b93c7ebefe8" />
 
-### Class-only-based presentation
+## Class-only-based presentation
 
 The following diagram shows the schema presentation. based on classes only. It can be observed that the block of citations is not visually connected with the rest of the schema. The properties cito:hasCitedEntity and cito:hasCitedEntity are recorded in the schema for the cito:Citation class, as well as there is :omid property in the Publication class, still there is no clue that the targets of these properties may overlap; so establishing the links between the publications and their citations.
 
@@ -96,11 +109,11 @@ We have used a more detailed class presentation mode (Equivalent classes), if co
 
 Furthermore, rdf:type relation has been shown visually; since its targets, if any, are always owl:Class, its in-lined presentation in the previous diagrams do not lose essential information.
 
-## Diagrams for Other Schemas
+# Diagrams for Other Schemas
 
 We provide diagrams for other schemas. The diagrams can be reproduced live in [ViziQuer Playground](https://viziquer.app) environment. If the project with the diagram positioning is not supplied, create a project with the respective (abstract) data schema, then follow the steps of creating a new schema diagram (starting from the 'Schema Diagram' button) in the new project environment.
 
-### Olympics data (QLever demo endpoint)
+## Olympics data (QLever demo endpoint)
 
 The data schema (abstract structure) has been extracted from https://qlever.dev/api/olympics on May 09, 2026. 
 
@@ -110,27 +123,27 @@ The visual environment is available on https://viziquer.app, search for "olympic
 
 The central source node keeps the diagram together. The data model designers are free not to assign class information to all resources.
 
-### Aalto University SPARQL Endpoint
+## Aalto University SPARQL Endpoint
 
 In the following diagram of Aalto University institutional data (the schema extracted from https://data.aalto.fi/sparql on May 09, 2025) the property end presentation in a node form helps understanding the connection between bibo:Article and :Person .
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e45c895f-3791-4420-8f0e-67f7ff0cdb2e" />
 
-### Ideal Protein Disorder Data
+## Ideal Protein Disorder Data
 
 Core part of the https://ideal-rdf.dbcls.jp/sparql endpoint (schema extracted on 09.05.2026) contains just a few classes. Still, the presentation of the schema in form of a diagram allows seeing the property connection patterns that are present in the data.
 
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/6e8e31cf-d450-4227-906d-00135f9215f9" />
 
 
-### Identifiers.org registry data schema
+## Identifiers.org registry data schema
 
 Endpoint https://sparql.api.identifiers.org/sparql (schema extraction 09.05.2026)
 
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/f83a8a15-61e3-4074-b149-f0bda34f63f5" />
 
 
-### European Skills and Occupations Registry
+## European Skills and Occupations Registry
 
 The schema does not rely on the property end visualization, yet it has been very helpful in communicating the endpoint structure to the domain experts.
 
