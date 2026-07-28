@@ -109,3 +109,13 @@ The visual environment is available on https://viziquer.app, search for "olympic
 <img width="80%" alt="image" src="https://github.com/user-attachments/assets/1dc1802a-6dfe-47df-a76e-9774b6436065" />
 
 The central source node keeps the diagram together. The data model designers are free not to assign class information to all resources.
+
+
+
+### Ideal Protein Disorder Data
+
+Core part of the https://ideal-rdf.dbcls.jp/sparql endpoint (schema extracted on 09.05.2026) contains just a few classes. Still, the presentation of the schema in form of a diagram allows seeing the property connection patterns that are present in the data.
+
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6e8e31cf-d450-4227-906d-00135f9215f9" />
+
+
