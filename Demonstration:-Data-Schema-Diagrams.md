@@ -11,7 +11,7 @@ ViziQuer is a tool for visual exploration and queries over RDF datasets. It allo
 
 ## Preparation
 
-- Register the user at [[ViziQuer Playground]](https://viziquer.app/). 
+- Register the user at [ViziQuer Playground](https://viziquer.app/). 
 - Create a project (`New ViziQuer Project`), for the Demo choose `DBLP Demo` as the example project (Note: a new empty project can be opened with any of the provided schemas, search for the name in the `DSS Schema` field)
 
 ## Explore (applies to the Demo project)
@@ -98,4 +98,12 @@ Furthermore, rdf:type relation has been shown visually; since its targets, if an
 
 ## Diagrams for Other Schemas
 
-ToDo
+### Olympics data (QLever demo endpoint)
+
+The data schema has been extracted from https://qlever.dev/api/olympics . 
+
+The visual environment is available on https://viziquer.app, search for "olympics" in the DSS Schema field in the New Viziquer project dialogue. The positioning of the diagram after the auto-layout is easy (this can be a first exercise in mastering the diagram positioning skill).
+
+<img width="1155" height="759" alt="image" src="https://github.com/user-attachments/assets/1dc1802a-6dfe-47df-a76e-9774b6436065" />
+
+The central source node keeps the diagram together. The data model designers are free not to assign class information to some resources.
