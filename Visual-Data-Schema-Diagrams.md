@@ -1,5 +1,9 @@
 A visual presentation of the current data schema, specified in the project, is available by following the 'Data Schema' button on the project's Diagrams view.
 
+### Note
+
+Schema diagram creation, including property-to-property link presentation, is presented in [Demonstration-Data-Schema-Diagrams](https://github.com/LUMII-Syslab/viziquer/wiki/Demonstration:-Data-Schema-Diagrams), as well
+
 # Schema Diagram Setup
 
 The schema diagram setup form contains two tabs: Classes and properties, and Class merging parameters.
